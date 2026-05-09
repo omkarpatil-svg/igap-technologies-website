@@ -145,15 +145,6 @@ Frontend & Data Science Enthusiast
 
 ---
 
-## 📬 Contact
-
-For collaboration or project discussions:
-
-📧 Email: your-email@example.com  
-🔗 LinkedIn: Add Your LinkedIn Profile Here  
-🌐 Portfolio: Add Portfolio Link Here
-
----
 
 ## ⭐ Support
 
